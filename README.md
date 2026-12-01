@@ -118,8 +118,8 @@ Choose from 4 pre-configured caption styles to match your brand:
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/ShounakHub/ViralCut-AI.git
-   cd ViralCut-AI
+   git clone https://github.com/ShounaksHub/viralcut-ai.git
+   cd viralcut-ai
    ```
 2. Double-click **`start_windows.bat`**.
    - Automatically initializes the virtual environment (`.venv`).
